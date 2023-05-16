@@ -1,1 +1,1 @@
-![image](https://github.com/karatelabs/karate-examples/assets/915480/c58114b7-b8a2-473a-ae7a-3ba5626b0773)
+<img height="500" src="https://github.com/karatelabs/karate-examples/assets/915480/c58114b7-b8a2-473a-ae7a-3ba5626b0773">
